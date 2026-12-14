@@ -1,0 +1,12 @@
+; 番茄小说去广告（收窄版）, 基于 zqzess FanQieNovel.snippet v3.0 改
+; 只保留广告专用域名和 novelapp 域名
+; 已去掉: bytedance.com / zijieapi.com / byteorge.com / bytegoofy.com 整后缀拦截
+; 已去掉: snssdk.com 核心域名 (i/mcs/tnc3/is/security 等, 抖音/头条也用)
+; 已去掉: 环信 easemob、微信登录 wxlogin、腾讯游戏、6 个写死 IP
+; 注意: 收窄后去广告效果可能不如原版, 需实测; 穿山甲广告域名仍会影响其他 app 的广告奖励
+
+host, p6-ad-sign.byteimg.com, reject
+host, p9-ad-sign.byteimg.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host, v6-novelapp.ixigua.com, reject
+host, *novelapp.ixigua.com, reject
